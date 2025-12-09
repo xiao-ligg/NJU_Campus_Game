@@ -1,0 +1,94 @@
+{
+  "eventName": "宿舍学习",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "这个周末，面对还未完成的学习任务，你决定在宿舍自习。虽然不如图书馆安静，但宿舍更方便而且更舒适。",
+      "choices": [
+        {
+          "text": "独自认真学习。",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        },
+        {
+          "text": "和室友讨论题目。",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "学了一会儿后情不自禁打开手边的手机。",
+          "nextNodeId": 3,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "系统",
+      "text": "虽然室友们的对话声有些嘈杂，但你足够专注，逐渐适应了在宿舍学习的节奏。",
+      "choices": [
+        {
+          "text": "完成了学习任务。",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "spirit": -2,
+            "mastery": 4
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "室友",
+      "text": "这道题我还有一个想法，可以直接利用二阶条件得出凸函数，再用凸函数的α-下水平集得出这个集合是凸集。是不是简单了许多？",
+      "choices": [
+        {
+          "text": "受到新学习方法的启发，并完成了学习任务。",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 2,
+            "mastery": 4
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "系统",
+      "text": "你被一条接着一条的短视频内容吸引，等到回过神来时已经是几个小时后了。面对剩下的任务，你只能草草了事。",
+      "choices": [
+        {
+          "text": "草草完成学习任务。",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 2,
+            "spirit": -2,
+            "mastery":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "系统",
+      "text": "宿舍学习结束了。",
+      "choices": [
+        {
+          "text": "无论如何，你完成了任务。",
+          "nextNodeId": -1,
+          "attributeEffects": {},
+          "description": "完成了宿舍学习。",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "dorm_study",
+              "message": "在宿舍学习是否让你学会了在不太理想的环境中保持专注？"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

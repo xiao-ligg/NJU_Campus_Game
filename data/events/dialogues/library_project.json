@@ -1,0 +1,160 @@
+{
+  "eventName": "图书馆做项目",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "你决定今天在图书馆完成通识课的项目报告。",
+      "choices": [
+        {
+          "text": "认真查找文献，写报告。",
+          "nextNodeId": 1,
+          "attributeEffects": {
+            "spirit":-2
+          }
+        },
+        {
+          "text": "把任务要求交给LLM，让它生成一份报告。",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "先刷一会儿手机。",
+          "nextNodeId": 3,
+          "attributeEffects": {
+            "mood":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "系统",
+      "text": "长时间的工作让你的项目报告进展顺利，但你感觉有点累。",
+      "choices": [
+        {
+          "text": "坚持继续工作，直到完成项目报告。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "grade":8,
+            "spirit": -4,
+            "mood":-2
+          }
+        },
+        {
+          "text": "有点累，稍微放松一下。",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "spirit": 2,
+            "mood":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "系统",
+      "text": "AI为你生成了一篇项目报告，但看起来并不是那么令人满意。",
+      "choices": [
+        {  
+          "text": "查找相关文献，仔细修改AI生成的报告。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "grade":8,
+            "spirit": -2
+          }
+        },
+        {
+          "text": "关我什么事，直接提交。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "grade":6
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "系统",
+      "text": "你刷了一会儿动态。",
+      "choices": [
+        {
+          "text": "该干活了，认真查找文献，写报告。",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        },
+        {
+          "text": "该干活了，让AI代劳吧。",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "手机真好玩，继续爽刷低脂小视频。",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mood":1,
+            "spirit":-1
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "系统",
+      "text": "你刷了一会儿短视频。",
+      "choices": [
+        {
+          "text": "继续认真查找文献，写报告直至完成。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "grade":10,
+            "spirit": -2
+          }
+        },
+        {
+          "text": "剩下的让AI代劳吧。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "grade":8
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 5,
+      "speakerName": "系统",
+      "text": "你沉迷于碎片化娱乐中，等你回过神来，时间剩的不多了。",
+      "choices": [
+        {  
+          "text": "只能AI生成一篇草草了事了。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "grade":6,
+            "mood":-2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 6,
+      "speakerName": "系统",
+      "text": "你完成了项目报告。",
+      "choices": [
+        {
+          "text": "回到宿舍。",
+          "nextNodeId": -1,
+          "attributeEffects": {},
+          "description": "完成项目报告。",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "library_project",
+              "message": "你掌握劳逸结合，高效地完成目标任务的方法了吗？"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

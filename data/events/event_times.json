@@ -1,0 +1,166 @@
+{
+  "events": [
+    {
+      "dialogueFile": "data/events/dialogues/dorm_intro.json",
+      "triggerMonth": 8,
+      "triggerDay": 25,
+      "triggerPeriod": "Morning",
+      "displayName": "宿舍第一天",
+      "description": "8月25日上午：宿舍适应剧情",
+      "requirements": "• 前往宿舍场景\n• 触发宿舍适应事件\n• 与室友互动或整理物品\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/classroom_PS.json",
+      "triggerMonth": 9,
+      "triggerDay": 2,
+      "triggerPeriod": "Morning",
+      "displayName": "概率论与数理统计课程",
+      "description": "Zhangsq你的浮木怎么办",
+      "requirements": "• 前往苏教楼教室场景\n• 触发概统课程事件\n• 在课堂完成学习\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/dorm_rest.json",
+      "triggerMonth": 9,
+      "triggerDay": 19,
+      "triggerPeriod": "Evening",
+      "displayName": "宿舍放松",
+      "description": "luguanluguanlulushijiandaole",
+      "requirements": "• 前往宿舍场景\n• 触发宿舍放松事件\n• 选择放松方式\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/dorm_argue.json",
+      "triggerMonth": 10,
+      "triggerDay": 9,
+      "triggerPeriod": "Night",
+      "displayName": "舍友深夜打游戏",
+      "description": "我的浮木亖了！堵桥来！",
+      "requirements": "• 前往宿舍场景\n• 触发舍友打游戏事件\n• 处理噪音问题（沟通或忍耐）\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/classroom_Opt.json",
+      "triggerMonth": 10,
+      "triggerDay": 15,
+      "triggerPeriod": "Afternoon",
+      "displayName": "最优化方法导论课程",
+      "description": "不赖，芙芙可爱",
+      "requirements": "• 前往南雍楼教室场景\n• 触发凸优化课程事件\n• 在课堂完成学习\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/classroom_PS_Gambling.json",
+      "triggerMonth": 10,
+      "triggerDay": 21,
+      "triggerPeriod": "Morning",
+      "displayName": "概率论与数理统计互动课堂--赌博游戏",
+      "description": "我们一般会用两个字来形容这种人：土块",
+      "requirements": "• 前往苏教楼教室场景\n• 触发概统互动游戏事件\n• 参与互动小游戏\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/playground_exercise.json",
+      "triggerMonth": 10,
+      "triggerDay": 26,
+      "triggerPeriod": "Afternoon",
+      "displayName": "校园跑",
+      "description": "花来！",
+      "requirements": "• 前往操场场景\n• 触发校园跑事件\n• 选择你的方式完成校园跑打卡\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/library_revise_midterm.json",
+      "triggerMonth": 10,
+      "triggerDay": 29,
+      "triggerPeriod": "Evening",
+      "displayName": "图书馆自习",
+      "description": "期中赤石来了",
+      "requirements": "• 前往图书馆场景\n• 触发图书馆自习事件\n• 选择你的方式完成自习\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/classroom_PS_midterm.json",
+      "triggerMonth": 11,
+      "triggerDay": 6,
+      "triggerPeriod": "Afternoon",
+      "displayName": "期中考试",
+      "description": "Zhangsq记得多带全家福",
+      "requirements": "• 前往苏教楼教室场景\n• 触发期中考试事件\n• 完成期中考试\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/dorm_social.json",
+      "triggerMonth": 11,
+      "triggerDay": 8,
+      "triggerPeriod": "Afternoon",
+      "displayName": "宿舍社交",
+      "description": "爽",
+      "requirements": "• 前往宿舍场景\n• 触发宿舍社交事件\n• 选择与室友社交的方式\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/playground_exercise1.json",
+      "triggerMonth": 11,
+      "triggerDay": 12,
+      "triggerPeriod": "Afternoon",
+      "displayName": "校园跑",
+      "description": "花来！",
+      "requirements": "• 前往操场场景\n• 触发校园跑事件\n• 选择你的方式完成校园跑打卡\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/playground_test.json",
+      "triggerMonth": 11,
+      "triggerDay": 16,
+      "triggerPeriod": "Afternoon",
+      "displayName": "体测",
+      "description": "花来！",
+      "requirements": "• 前往操场场景\n• 触发体测事件\n• 完成体测\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/classroom_PS1.json",
+      "triggerMonth": 11,
+      "triggerDay": 25,
+      "triggerPeriod": "Morning",
+      "displayName": "概率论与数理统计课程",
+      "description": "被天才少年颗秒了",
+      "requirements": "• 前往苏教楼教室场景\n• 触发概统课程事件\n• 在课堂完成学习\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/dorm_study.json",
+      "triggerMonth": 11,
+      "triggerDay": 29,
+      "triggerPeriod": "Evening",
+      "displayName": "宿舍学习",
+      "description": "并非学习",
+      "requirements": "• 前往宿舍场景\n• 触发宿舍学习事件\n• 选择在宿舍学习的方式\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/classroom_Opt1.json",
+      "triggerMonth": 12,
+      "triggerDay": 3,
+      "triggerPeriod": "Afternoon",
+      "displayName": "最优化方法导论课程",
+      "description": "这什么78玩意",
+      "requirements": "• 前往南雍楼教室场景\n• 触发凸优化课程事件\n• 在课堂完成学习\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/library_project.json",
+      "triggerMonth": 12,
+      "triggerDay": 15,
+      "triggerPeriod": "Morning",
+      "displayName": "图书馆做项目",
+      "description": "DDL是第一生产力",
+      "requirements": "• 前往图书馆场景\n• 触发图书馆做项目事件\n• 完成项目报告\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/library_revise_final.json",
+      "triggerMonth": 12,
+      "triggerDay": 25,
+      "triggerPeriod": "Morning",
+      "displayName": "期末复习",
+      "description": "骗你的，其实去原神FES了",
+      "requirements": "• 前往图书馆场景\n• 触发期末复习事件\n• 以你的方式完成期末复习\n• 选择完成选项"
+    },
+    {
+      "dialogueFile": "data/events/dialogues/classroom_Opt_final.json",
+      "triggerMonth": 12,
+      "triggerDay": 29,
+      "triggerPeriod": "Afternoon",
+      "displayName": "期末考试",
+      "description": "压力",
+      "requirements": "• 前往南雍楼教室场景\n• 触发期末考试事件\n• 完成期末考试\n• 选择完成选项"
+    }
+  ]
+}

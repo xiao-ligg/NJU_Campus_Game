@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="17">
+ <tileset firstgid="1" source="Teleport_Waypoint.tsx"/>
+ <tileset firstgid="2" source="wholemap.tsx"/>
+ <layer id="4" name="Background" width="30" height="20">
+  <data encoding="base64" compression="zlib">
+   eJwN0wPXEAYAQNFvX7Zt27Ztu5axbNu2bduuZbtl23btnvPuT3iBAQEBQQhKMIITgpCEIjRhCEs4whOBiEQiMlGISjSiE4OYxCI2cYhLPOKTgIQkIjFJSEoykpOClKQiNWlISzrSk4GMZCIzWchKNrKTg5zkIjd5yEs+8lOAghSiMEUoSjGKU4KSlKI0ZShLOcpTgYpUojJVqEo1qlODmtSiNnWoSz3q04C/aUgjGtOEpjSjOS1oSSv+oTVtaEs72tOBjnSiM13oSje604Oe9KI3fehLP/ozgIEMYjBDGMowhjOCkYxiNGMYyzjGM4GJTGIyU5jKNKYzg5nMYjZzmMs85rOAhSxiMUtYyjKWs4KVrGI1a1jLOtazgY1sYjNb2Mo2trODnexiN3vYyz72c4CD/MshDnOEoxzjOCc4ySlOc4aznOM8F7jIJS5zhav8xzWuc4Ob3OI2d7jLPe7zgIc84jFPeMoznvOCl7ziNW94yzve84GPfOIzX/jKN77zg5/84jd/CPhLBBKEoAQjOCEISShCE4awhCM8EYhIJCIThahEIzoxiEksYhOHuMQjPglISCISk4SkJCM5KUhJKlKThrSkIz0ZyEgmMpOFrGQjOznISS5yk4e85CM/BShIIQpThKIUozglKEkpSlOGspSjPBWoSCUqU4WqVKM6NahJLWpTh7rUoz4N+JuGNKIxTWhKM5rTgpa04h9a04a2tKM9HehIJzrTha50ozs96EkvetOHvvSjPwMYyCAGM4ShDGM4IxjJKEYzhrGMYzwTmMgkJjOFqUxjOjOYySxmM4e5zGM+C1jIIhazhKUsYzkrWMkqVrOGtaxjPRvYyCY2s4WtbGM7O9jJLnazh73sYz8HOMi/HOIwRzjKMY5zgpOc4jRnOMs5znOBi1ziMle4yn9c4zo3uMktbnOHu9zjPg94yCMe84SnPOM5L3jJK17zhre84z0f+MgnPvOFr3zjOz/4yS9+84eAQP8TSBCCEozghCAkoQhNGMISjvBEICKRiEwUohKN6MQgJrGITRziEo/4JCAhiUhMEpKSjOSkICWpSE0a0pKO9GQgI5nITBayko3s5CAnuchNHvKSj/wUoCCFKEwRilKM4pSgJKUoTRnKUo7yVKAilahMFapSjerUoCa1+B+F/xBo
+  </data>
+ </layer>
+ <objectgroup id="3" name="Events">
+  <object id="5" name="Teleport_Waypoint_0" gid="1" x="71.8557" y="138.029" width="31" height="32">
+   <properties>
+    <property name="Sequence" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="15" name="Teleport_Waypoint_4" gid="1" x="302.5" y="144" width="31" height="32">
+   <properties>
+    <property name="Sequence" type="int" value="4"/>
+   </properties>
+  </object>
+  <object id="16" name="Teleport_Waypoint_3" gid="1" x="120.5" y="199.001" width="31" height="32">
+   <properties>
+    <property name="Sequence" type="int" value="3"/>
+   </properties>
+  </object>
+  <object id="14" name="Teleport_Waypoint_2" gid="1" x="93.2564" y="248.32" width="31" height="32">
+   <properties>
+    <property name="Sequence" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="7" name="Teleport_Waypoint_1" gid="1" x="127" y="144" width="31" height="32">
+   <properties>
+    <property name="Sequence" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="12" name="Teleport_Waypoint_5" gid="1" x="333" y="181" width="31" height="32">
+   <properties>
+    <property name="Sequence" type="int" value="0"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

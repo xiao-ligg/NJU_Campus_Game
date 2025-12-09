@@ -1,0 +1,202 @@
+{
+  "eventName": "图书馆自习",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "期中考试临近，你来到了图书馆，准备好好复习一下相关知识。",
+      "choices": [
+        {
+          "text": "认真翻阅材料，加强对概念和公式的理解。",
+          "nextNodeId": 1,
+          "attributeEffects": {
+            "mastery":4,
+            "spirit":-2
+          }
+        },
+        {
+          "text": "做一会儿往年卷，熟悉题型，加强对解题方法的运用能力。",
+          "nextNodeId": 2,
+          "attributeEffects": {
+            "mastery":4,
+            "spirit":-2
+          }
+        },
+        {
+          "text": "先刷一会儿手机。",
+          "nextNodeId": 3,
+          "attributeEffects": {
+            "mood":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "系统",
+      "text": "你看完了课程PPT，对概念和公式的理解更深入了。",
+      "choices": [
+        {
+          "text": "做一些往年卷来检验对知识的实际运用能力。",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mastery":4,
+            "spirit": -2,
+            "mood":-2
+          }
+        },
+        {
+          "text": "学的有点累，稍微放松一下。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "spirit": 2,
+            "mood":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "系统",
+      "text": "你做了一套往年卷，感觉对知识的运用更加得心应手了。",
+      "choices": [
+        {  
+          "text": "翻看课程材料来加强理解。",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mastery": 2,
+            "spirit": -2,
+            "mood":-2
+          }
+        },
+        {
+          "text": "学的有点累，稍微放松一下。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "spirit": 2,
+            "mood":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "系统",
+      "text": "你刷了一会儿动态。",
+      "choices": [
+        {
+          "text": "该干活了，先看看材料吧。",
+          "nextNodeId": 1,
+          "attributeEffects": {
+            "mastery":2,
+            "spirit":-2
+          }
+        },
+        {
+          "text": "该干活了，先做往年卷吧。",
+          "nextNodeId": 2,
+          "attributeEffects": {
+            "mastery":4,
+            "spirit":-2
+          }
+        },
+        {
+          "text": "手机真好玩，继续爽刷低脂小视频。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "mood":2,
+            "spirit":-2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "系统",
+      "text": "你做了一套往年卷，感觉对知识的运用更加得心应手了。",
+      "choices": [
+        {  
+          "text": "时间有点晚了，该走了。",
+          "nextNodeId": 8,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 5,
+      "speakerName": "系统",
+      "text": "你看完了课程PPT，对概念和公式的理解更深入了。",
+      "choices": [
+        {  
+          "text": "时间有点晚了，该走了。",
+          "nextNodeId": 8,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 6,
+      "speakerName": "系统",
+      "text": "你刷了一会儿短视频。时间不知不觉中悄悄溜走。",
+      "choices": [
+        {
+          "text": "该干活了，看看材料吧。",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mastery":4,
+            "spirit":-2
+          }
+        },
+        {
+          "text": "该干活了，做往年卷吧。",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mastery":4,
+            "spirit":-1
+          }
+        },
+        {
+          "text": "沉迷其中难以自拔。",
+          "nextNodeId": 7,
+          "attributeEffects": {
+            "mood":2,
+            "spirit":-2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 7,
+      "speakerName": "系统",
+      "text": "你继续流连在各种短视频和动态中。等你回过神来，时间已经不早了。",
+      "choices": [
+        {  
+          "text": "时间有点晚了，该走了。",
+          "nextNodeId": 8,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 8,
+      "speakerName": "系统",
+      "text": "随着你返回宿舍，图书馆自习结束了。",
+      "choices": [
+        {
+          "text": "回到宿舍。",
+          "nextNodeId": -1,
+          "attributeEffects": {},
+          "description": "完成图书馆自习。",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "library_revise_midterm",
+              "message": "你掌握在自习的过程中劳逸结合，保持高效的方法了吗？"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

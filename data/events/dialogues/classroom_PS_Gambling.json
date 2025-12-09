@@ -1,0 +1,48 @@
+{
+  "eventName": "概统课程赌博小游戏",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "Zhangsq老师带着标志性的笑容走了进来，即将进行有趣的模拟赌博互动游戏。",
+      "choices": [
+        {
+          "text": "参与互动游戏",
+          "nextNodeId": 1,
+          "attributeEffects": {},
+            "triggerEvent": {
+            "type": "MiniGame",
+            "props": {
+              "maxRounds": 3,
+              "aiAggressiveness": 0.6,
+              "description": "张绍群的课堂小游戏 - 骰子游戏"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "系统",
+      "text": "游戏很有趣，有人梭哈，有人保守下注，有人试图研究相关理论来提高收益。你收获颇多，对知识有了更深的理解。",
+      "choices": [
+        {
+          "text": "确定",
+          "nextNodeId": -1,
+          "attributeEffects": {
+            "mastery":4,
+            "mood":4
+          },
+           "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "classroom_PS_Gambling",
+              "message": "你完成了互动小游戏。"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

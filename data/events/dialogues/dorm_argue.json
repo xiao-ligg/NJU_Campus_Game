@@ -1,0 +1,233 @@
+{
+  "eventName": "舍友深夜打游戏",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "深夜，你正准备休息，但宿舍里室友邬路路打三角洲的声音一直没有停下来过。他正在和队友语音聊天，声音很大。",
+      "choices": [
+        {
+          "text": "直接了当地提醒室友。",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        },
+        {
+          "text": "委婉地提醒室友。",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "戴上耳塞，忍着。",
+          "nextNodeId": 3,
+          "attributeEffects": {}
+        },
+        {
+          "text": "先等一会儿再说。",
+          "nextNodeId": 4,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "室友邬路路",
+      "text": "（被打断，有点不耐烦）\"怎么了？我在绝密航天猛攻（堵桥）呢，别影响我架枪！（继续游戏，在桥上架枪）\"",
+      "choices": [
+        {
+          "text": "坚持要求他降低音量。",
+          "nextNodeId": 5,
+          "attributeEffects": {}
+        },
+        {
+          "text": "礼貌地说明你需要休息。",
+          "nextNodeId": 6,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "你",
+      "text": "\"那个...已经很晚了，能不能稍微小声一点？我明天还有课...\"",
+      "choices": [
+        {
+          "text": "等待室友回应",
+          "nextNodeId": 7,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "系统",
+      "text": "你戴上耳塞，试图屏蔽噪音。虽然能减轻一些影响，但室友的声音还是能听到，你的休息质量受到了影响。",
+      "choices": [
+        {
+          "text": "继续忍耐",
+          "nextNodeId": 8,
+          "attributeEffects": {
+            "spirit": -2,
+            "mood": -2
+          }
+        },
+        {
+          "text": "还是决定提醒室友",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "系统",
+      "text": "你观察了一会儿，发现室友邬路路完全沉浸在游戏中，丝毫没有注意到时间已经很晚了。他甚至开始激动地喊叫：“卧槽！！我被老太狙倒了！”",
+      "choices": [
+        {
+          "text": "必须提醒他了",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "再等一会儿看看",
+          "nextNodeId": 9,
+          "attributeEffects": {
+            "spirit": -2,
+            "mood":-2,
+            "strength":-2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 5,
+      "speakerName": "室友邬路路",
+      "text": "（稍微降低音量，但语气不太高兴）\"好吧好吧，我小声点。不过这把真的很重要，要是这把没撤出去那我就得破产了。\"",
+      "choices": [
+        {
+          "text": "感谢他的配合",
+          "nextNodeId": 10,
+          "attributeEffects": {
+            "mood": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 6,
+      "speakerName": "室友邬路路",
+      "text": "（意识到问题，有些歉意）\"行行行，这把打完我就下了。不好意思啊。\"",
+      "choices": [
+        {
+          "text": "表示理解",
+          "nextNodeId": 11,
+          "attributeEffects": {
+            "mood": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 7,
+      "speakerName": "室友邬路路",
+      "text": "（转过头）\"啊，不好意思！我这把打完就下，不会吵到你了。\"",
+      "choices": [
+        {
+          "text": "感谢他的理解",
+          "nextNodeId": 11,
+          "attributeEffects": {
+            "mood": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 8,
+      "speakerName": "系统",
+      "text": "你整晚都在邬路路的喊叫中度过，虽然勉强睡着了，但睡眠质量很差。第二天你感到疲惫不堪，精神状态不佳。",
+      "choices": [
+        {
+          "text": "下次一定要学会沟通啊。",
+          "nextNodeId": -1,
+          "attributeEffects": {
+            "spirit": -6,
+            "strength": -2,
+            "mood":-4
+          },
+          "description": "经历了舍友噪音困扰，学会了沟通的重要性.",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "dorm_argue",
+              "message": "害怕与室友沟通让你睡了最近几周最糟糕的一觉。你下定决心下一次要主动沟通解决问题。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 9,
+      "speakerName": "系统",
+      "text": "你又等了一会儿，但室友完全没有停下来的意思。时间越来越晚，你感到越来越疲惫和烦躁。",
+      "choices": [
+        {
+          "text": "必须采取行动了",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "实在不好意思说，忍着吧。",
+          "nextNodeId": 8,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 10,
+      "speakerName": "系统",
+      "text": "虽然室友降低了音量，但偶尔的喊叫还是会影响你的休息。而且你直率的表达方式似乎让他有些不高兴，你们之间的关系变差了。",
+      "choices": [
+        {
+          "text": "勉强可以休息了",
+          "nextNodeId": -1,
+          "attributeEffects": {
+            "spirit": -2,
+            "strength": -2,
+            "mood":-6
+          },
+          "description": "解决了部分噪音问题，但休息质量仍受影响.",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "dorm_argue",
+              "message": "你决定下一次更换更容易让人接受的沟通方式。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 11,
+      "speakerName": "系统",
+      "text": "室友最终撤离成功，随后结束了游戏。你终于可以安心休息了。通过这次沟通，你们的关系反而更好了，彼此都学会了尊重和理解。",
+      "choices": [
+        {
+          "text": "好好休息",
+          "nextNodeId": -1,
+          "attributeEffects": {
+            "spirit": 4,
+            "mood": 4
+          },
+          "description": "成功解决了噪音问题，学会了有效沟通",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "dorm_argue",
+              "message": "主动且友好的沟通有效地解决了问题。"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

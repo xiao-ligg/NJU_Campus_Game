@@ -1,0 +1,98 @@
+{
+  "eventName": "宿舍第一天",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "你第一次来到宿舍，这里是你大学生活的起点。室友们正在各自忙碌着。",
+      "choices": [
+        {
+          "text": "和室友打招呼",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        },
+        {
+          "text": "先整理自己的东西",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "观察宿舍环境",
+          "nextNodeId": 3,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "室友邬路路",
+      "text": "你好！我是你的室友邬路路。我喜欢玩三角洲。以后我们就是一家人了。",
+      "choices": [
+        {
+          "text": "很高兴认识你",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 4
+          }
+        },
+        {
+          "text": "请多关照",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 4
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "系统",
+      "text": "你开始整理自己的物品，把宿舍布置得井井有条。",
+      "choices": [
+        {
+          "text": "完成整理",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 2,
+            "spirit": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "系统",
+      "text": "你仔细观察了宿舍的环境，了解了各种设施的位置。",
+      "choices": [
+        {
+          "text": "适应了环境",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "系统",
+      "text": "经过一番适应，你开始熟悉宿舍生活。",
+      "choices": [
+        {
+          "text": "我已经适应了宿舍生活",
+          "nextNodeId": -1,
+          "attributeEffects": {},
+          "description": "完成宿舍适应，可以继续宿舍生活的其他活动",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "dorm_intro",
+              "message": "你已经适应了宿舍生活！"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

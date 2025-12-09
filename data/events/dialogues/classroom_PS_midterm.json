@@ -1,0 +1,180 @@
+{
+  "eventName": "期中考试",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "你来到教室，发现今天的气氛有些紧张。老师宣布将进行期中考试，检验这段时间的学习成果。",
+      "choices": [
+        {
+          "text": "准备好了",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        },
+        {
+          "text": "些许紧张",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "深呼吸调整状态",
+          "nextNodeId": 3,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "老师",
+      "text": "很好！自信是成功的一半。让我们开始测试吧。",
+      "choices": [
+        {
+          "text": "开始测试",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 2,
+            "spirit": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "老师",
+      "text": "紧张是正常的，深呼吸孩子",
+      "choices": [
+        {
+          "text": "我会努力的",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 2,
+            "spirit": 0
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "系统",
+      "text": "你深呼吸，调整了心态，感觉更加平静和专注了。",
+      "choices": [
+        {
+          "text": "开始测试",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 2,
+            "spirit": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "老师",
+      "text": "测试包含基础题、练习题和进阶题，全面检验你们的学习成果。分数期望会控制在75左右。",
+      "choices": [
+        {
+          "text": "（大致扫了一遍试卷）不是哥们，这试卷做下来平均分有75？",
+          "nextNodeId": 7,
+          "attributeEffects": {
+            "mood": -10
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 5,
+      "speakerName": "老师",
+      "text": "测试结束！",
+      "choices": [
+        {
+          "text": "老师再见（再也不见）。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "spirit": -2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 6,
+      "speakerName": "系统",
+      "text": "你完成了期中考试",
+      "choices": [
+        {
+          "text": "结束期中考试",
+          "nextNodeId": -1,
+          "attributeEffects": {
+            "mood":6
+          },
+          "description": "学期过半",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "classroom_PS_midterm",
+              "message": "期中考试结束，不知道你考的如何呢？"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 7,
+      "speakerName": "老师",
+      "text": "（送分题）1.将四个球投入一个大圆内，每个球随机出现在圆圈中的任意一点。求四个球同时出现在同一个半圆内的概率是多少？",
+      "choices": [
+        {
+          "text": "钝角",
+          "nextNodeId": 9,
+          "attributeEffects": {}
+        },
+        {
+          "text": "4/3",
+          "nextNodeId": 9,
+          "attributeEffects": {}
+        },
+        {
+          "text": "1/2",
+          "nextNodeId": 8,
+          "attributeEffects": {
+            "grade": 5
+          }
+        },
+        {
+          "text": "请输入文本",
+          "nextNodeId": 9,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 8,
+      "speakerName": "系统",
+      "text": "恭喜你，回答正确！",
+      "choices": [
+        {
+          "text": "继续考试",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mood": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 9,
+      "speakerName": "系统",
+      "text": "菜就多练。",
+      "choices": [
+        {
+          "text": "继续考试",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mood": -2
+          }
+        }
+      ]
+    }
+  ]
+}

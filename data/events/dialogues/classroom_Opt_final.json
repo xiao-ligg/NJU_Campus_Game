@@ -1,0 +1,120 @@
+{
+  "eventName": "期末考试",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "教室里格外安静，老师和助教抱着试卷走进来",
+      "choices": [
+        {
+          "text": "满脸自信，毫不担心",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        },
+        {
+          "text": "担心题太难",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "快速默写关键公式",
+          "nextNodeId": 3,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "老师",
+      "text": "呦，那么自信，希望你能取得好成绩哦",
+      "choices": [
+        {
+          "text": "接接接，感谢老师的祝福",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 2,
+            "spirit": 0
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "老师",
+      "text": "别怕别怕，试卷里的题目都是基础题型，平时作业里也有，调整心态就能应对。",
+      "choices": [
+        {
+          "text": "谢谢老师提醒，我试试",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 2,
+            "spirit": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "系统",
+      "text": "你在草稿纸上快速写下核心重要公式，脑海中清晰浮现各类优化问题的解题流程，紧张感逐渐消散。",
+      "choices": [
+        {
+          "text": "可以开始测试了",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood": 0,
+            "spirit": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "老师",
+      "text": "测试正式开始",
+      "choices": [
+        {
+          "text": "专注答题",
+          "nextNodeId": 5,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 5,
+      "speakerName": "老师",
+      "text": "测试结束！",
+      "choices": [
+        {
+          "text": "长舒了一口气",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "mood": -2,
+            "spirit": -2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 6,
+      "speakerName": "系统",
+      "text": "你顺利完成了所有的期末考试，这一学期终于告一段落。",
+      "choices": [
+        {
+          "text": "结束本学期课程",
+          "nextNodeId": -1,
+          "attributeEffects": {},
+          "description": "学期圆满结束",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "classroom_Opt_final",
+              "message": "期末考试顺利结束！不知你的发挥如何？对今后更深入的学习又有什么打算？"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

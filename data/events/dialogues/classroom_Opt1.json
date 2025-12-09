@@ -1,0 +1,162 @@
+{
+  "eventName": "凸优化课堂",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "你走进教室，老师正在调试投影，准备讲解凸优化相关理论。",
+      "choices": [
+        {
+          "text": "坐在前排认真准备",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        },
+        {
+          "text": "找中间位置坐下，打开电脑备用",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "觉得理论枯燥，转身离开",
+          "nextNodeId": 3,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "老师",
+      "text": "你专注的态度被老师注意到，课堂上重点讲解了凸函数相关内容。",
+      "choices": [
+        {
+          "text": "全程紧跟思路，记录关键推导",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mastery": 4,
+            "spirit": -2,
+            "mood": 0
+          }
+        },
+        {
+          "text": "听懂核心后，偷偷刷优化算法案例",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mastery": 4,
+            "mood": -2,
+            "spirit": -2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "系统",
+      "text": "你坐在中间区域，电脑屏幕亮着，既能听到老师讲课，也能随时操作设备。",
+      "choices": [
+        {
+          "text": "边听边用MATLAB验证算法",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mastery": 4,
+            "spirit": -2,
+            "mood": 0
+          }
+        },
+        {
+          "text": "觉得后排更自由，悄悄移动过去",
+          "nextNodeId": 6,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "系统",
+      "text": "你离开了教室，错过课堂内容，但通过同学得知本节课后有随堂小测，成绩计入平时分。",
+      "choices": [
+        {
+          "text": "翻看课堂ppt，准备回教室参加考试",
+          "nextNodeId": 4,
+          "attributeEffects": {
+          }
+        },
+        {
+          "text": "感觉回去太麻烦，准备放弃小测",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mastery": 0,
+            "spirit": 2,
+            "mood": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "老师",
+      "text": "课程结束前，老师宣布进行15分钟随堂小测，考察凸函数判定和最优性条件。",
+      "choices": [
+        {
+          "text": "独立完成小测，仔细验算",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mastery": 6,
+            "spirit": -2,
+            "mood": -2
+          }
+        },
+        {
+          "text": "由于老师没有要求交手机，你偷鸡摸狗的拿出手机准备利用AI来帮你完成小测",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mastery": 4,
+            "spirit": -2,
+            "mood": 2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 5,
+      "speakerName": "系统",
+      "text": "小测结束后，老师批改并反馈了成绩",
+      "choices": [
+        {
+          "text": "领取小测结果",
+          "nextNodeId": -1,
+          "attributeEffects": {},
+          "description": "学习任务完成",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "classroom_Opt1",
+              "message": "Opt理论的掌握需要持续练习，请大家不要松懈"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 6,
+      "speakerName": "系统",
+      "text": "你坐在后排，周围同学偶尔讨论知识点，老师的声音有些模糊。",
+      "choices": [
+        {
+          "text": "凑到同学旁边蹭笔记，勉强跟上",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mastery": 2,
+            "spirit": -2,
+            "mood": 2
+          }
+        },
+        {
+          "text": "感觉这里太吵不利于学习，返回前排",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        }
+      ]
+    }
+  ]
+}

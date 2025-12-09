@@ -1,0 +1,121 @@
+{
+  "eventName": "宿舍社交",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "你回到宿舍，发现室友们正在聊天。宿舍里的氛围比之前更加活跃了。",
+      "choices": [
+        {
+          "text": "加入和室友们的聊天。",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        },
+        {
+          "text": "提议大家一起出去玩玩。",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "和室友分享学习心得。",
+          "nextNodeId": 3,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "室友A",
+      "text": "你觉得这里的食堂怎么样？我觉得还不错。",
+      "choices": [
+        {
+          "text": "确实，至少比鼓楼的好多了。",
+          "nextNodeId": 4,
+          "attributeEffects": {}
+        },
+        {
+          "text": "总算不用嚼菜根了。",
+          "nextNodeId": 4,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "室友邬路路",
+      "text": "好，那我们去看个电影顺便再吃个晚饭吧。",
+      "choices": [
+        {
+          "text": "好主意。现在就出发吧。",
+          "nextNodeId": 5,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "室友B",
+      "text": "这种思路确实很好，比直接从定义出发来证明方便多了。",
+      "choices": [
+        {
+          "text": "继续和室友们交流。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "mood":2,
+            "mastery":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "室友邬路路",
+      "text": "那我缺的这个汉口路小食堂和广州路大食堂这一块谁给我补啊？",
+      "choices": [
+        {
+          "text": "还有帝王蟹这一块呢。合着我们一走他们就吃上好的了。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "mood":4,
+            "spirit":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 5,
+      "speakerName": "系统",
+      "text": "你们欣赏了新电影，在自助烤肉吃了晚饭，好不快活。",
+      "choices": [
+        {
+          "text": "坐上电车返回学校。",
+          "nextNodeId": 6,
+          "attributeEffects": {
+            "mood":6
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 6,
+      "speakerName": "系统",
+      "text": "你和室友们在交往中加深了关系。",
+      "choices": [
+        {
+          "text": "你期待进一步加深友谊。",
+          "nextNodeId": -1,
+          "attributeEffects": {},
+          "description": "完成宿舍社交。",
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "dorm_social",
+              "message": "你和室友们的交往给了你不小的收获。"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "main.tmx",
+    "expandedProjectPaths": [
+        ".",
+        "NJU_Campus_RPG_Game",
+        "NJU_Campus_RPG_Game/map/mymaps",
+        "NJU_Campus_RPG_Game/map"
+    ],
+    "file.lastUsedOpenFilter": "全部文件 (*)",
+    "fileStates": {
+        "Assets.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Bed.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "BlackBlock.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Bronya_Idle.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Program Files/Tiled/examples/desert.tmx": {
+            "scale": 0.4831,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 640.6541088801491,
+                "y": 639.61912647485
+            }
+        },
+        "C:/Program Files/Tiled/examples/desert.tsx": {
+            "scaleInDock": 1
+        },
+        "Classroom_Demo.tmx": {
+            "expandedObjectLayers": [
+                3
+            ],
+            "scale": 2.1909375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 252.85979175581232,
+                "y": 223.42033946655258
+            }
+        },
+        "D:/Assets.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/EventTriangle.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/Kiana_all.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/background.tsx": {
+            "scaleInDock": 1
+        },
+        "D:/buildings.tsx": {
+            "scaleInDock": 1
+        },
+        "Dormitory.tmx": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 2.52900390625,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 255.83194964667723,
+                "y": 176.15631154187747
+            }
+        },
+        "EventTriangle.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Kiana_all.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Library_Demo.tmx": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 2.1671875,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 256.0922855082913,
+                "y": 176.03460706560924
+            }
+        },
+        "Mei_Idle.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "NJU_Campus_RPG_Game/map/mymaps/Classroom_Demo.tmx": {
+            "scale": 2.1909375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 200.82727143060907,
+                "y": 159.9771787191556
+            }
+        },
+        "NJU_Campus_RPG_Game/map/mymaps/EventTriangle.tsx": {
+            "scaleInDock": 1
+        },
+        "NJU_Campus_RPG_Game/map/mymaps/Kiana_all.tsx": {
+            "scaleInDock": 1
+        },
+        "NJU_Campus_RPG_Game/map/mymaps/Library_Demo.tmx": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 2.1909375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 239.8516616745115,
+                "y": 159.74896591071177
+            }
+        },
+        "NJU_Campus_RPG_Game/map/mymaps/background.tsx": {
+            "scaleInDock": 1
+        },
+        "NJU_Campus_RPG_Game/map/mymaps/buildings.tsx": {
+            "scaleInDock": 1
+        },
+        "NPC_Librarian_Idle.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "NPC_Student_1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "NPC_Student_2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "NPC_Student_3.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "NPC_Student_4.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "NPC_Student_5.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "NPC_Teacher1_Idle.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Playground_Demo.tmx": {
+            "expandedObjectLayers": [
+                3
+            ],
+            "scale": 2.52900390625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 240.01544580453336,
+                "y": 159.94439510368
+            }
+        },
+        "Playground_Demo.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Teleport_Waypoint.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tiled111/Assets.tsx": {
+            "scaleInDock": 1
+        },
+        "Tiled111/EventTriangle.tsx": {
+            "scaleInDock": 1
+        },
+        "Tiled111/Interior.tsx": {
+            "scaleInDock": 1
+        },
+        "Tiled111/Kiana_all.tsx": {
+            "scaleInDock": 1
+        },
+        "Tiled111/TopDownHouse_DoorsAndWindows.tsx": {
+            "scaleInDock": 1
+        },
+        "Tiled111/background.tsx": {
+            "scaleInDock": 1
+        },
+        "Tiled111/c8a1bec0050230a5528ecdf063148e63.tsx": {
+            "scaleInDock": 1
+        },
+        "Tiled111/宿舍.tsx": {
+            "scaleInDock": 1
+        },
+        "TopDownHouse_DoorsAndWindows.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "WhiteBlock.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "background.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "barrier.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "buildings.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "demo.114.tmx": {
+            "scale": 0.752578125,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 639.8006851448147,
+                "y": 640.4650679954323
+            }
+        },
+        "demo.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 641,
+                "y": 639
+            }
+        },
+        "demo.tmx#desert": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "demo.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "desert.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "free_pixel_16_woods.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "furniture.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "main.tmx": {
+            "scale": 2,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 239.75,
+                "y": 160
+            }
+        },
+        "playground.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "tiles and items.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "wholemap.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "宿舍.tmx": {
+            "scale": 2.4046875,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 223.93762183235867,
+                "y": 144.093567251462
+            }
+        }
+    },
+    "frame.defaultDuration": 200,
+    "last.exportedFilePath": "D:/Code/Projects/NJUSZ",
+    "last.externalTilesetPath": "D:/Code/Projects/NJUSZ",
+    "last.imagePath": "D:/Code/Projects/NJUSZ",
+    "map.height": 22,
+    "map.lastUsedExportFilter": "Tiled 地图文件 (*.tmx *.xml)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 32,
+    "openFiles": [
+        "Classroom_Demo.tmx",
+        "barrier.tsx",
+        "Library_Demo.tmx",
+        "main.tmx",
+        "Teleport_Waypoint.tsx",
+        "wholemap.tsx",
+        "NPC_Teacher1_Idle.tsx",
+        "Playground_Demo.tmx",
+        "NPC_Student_1.tsx",
+        "Bronya_Idle.tsx",
+        "NPC_Student_2.tsx",
+        "NPC_Student_3.tsx",
+        "NPC_Librarian_Idle.tsx",
+        "NPC_Student_4.tsx",
+        "tiles and items.tsx",
+        "TopDownHouse_DoorsAndWindows.tsx",
+        "Dormitory.tmx",
+        "Bed.tsx",
+        "WhiteBlock.tsx",
+        "BlackBlock.tsx",
+        "NPC_Student_5.tsx"
+    ],
+    "project": "未命名.tiled-project",
+    "property.type": "string",
+    "recentFiles": [
+        "Classroom_Demo.tmx",
+        "barrier.tsx",
+        "Library_Demo.tmx",
+        "NPC_Student_5.tsx",
+        "BlackBlock.tsx",
+        "WhiteBlock.tsx",
+        "Bed.tsx",
+        "Dormitory.tmx",
+        "TopDownHouse_DoorsAndWindows.tsx",
+        "tiles and items.tsx",
+        "NPC_Student_4.tsx",
+        "NPC_Librarian_Idle.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 32,
+        "width": 32
+    }
+}

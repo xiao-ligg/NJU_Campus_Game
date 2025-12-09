@@ -1,0 +1,48 @@
+{
+  "eventName": "体测日",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "你",
+      "text": "我感觉已经做好准备了",
+      "choices": [
+        {
+          "text": "进行体能综合训练",
+          "nextNodeId": 1,
+          "attributeEffects": {
+            "spirit": -4,
+            "mood": 2
+          },
+            "triggerEvent": {
+            "type": "StrengthGame",
+            "props": {
+              "taskId": "physical_fitness_test",
+              "gameDuration": 25,
+              "description": "体测"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "系统",
+      "text": "你完成了体测，虽然很累，但是松了口气。",
+      "choices": [
+        {
+          "text": "确定",
+          "nextNodeId": -1,
+          "attributeEffects": {},
+           "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "playground_test",
+              "message": "你完成了体测！"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

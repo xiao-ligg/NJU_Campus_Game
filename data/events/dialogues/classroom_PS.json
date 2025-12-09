@@ -1,0 +1,142 @@
+{
+  "eventName": "概率论课堂",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "系统",
+      "text": "你来到教室，老师正在讲解概念。",
+      "choices": [
+        {
+          "text": "认真听讲",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        },
+        {
+          "text": "坐在后排听课",
+          "nextNodeId": 2,
+          "attributeEffects": {}
+        },
+        {
+          "text": "离开教室",
+          "nextNodeId": 3,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "老师",
+      "text": "很好！你看起来很专注。今天我们要学习一些重要概念。",
+      "choices": [
+        {
+          "text": "认真学习",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mastery": 4,
+            "spirit":-2,
+            "mood":0
+          }
+        },
+        {
+          "text": "一边听讲一边刷手机",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mastery": 2,
+            "mood":2,
+          "spirit":-2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "系统",
+      "text": "你坐在后排，虽然距离较远，但也能听到老师的讲解。",
+      "choices": [
+        {
+          "text": "继续呆在原位，选择性的听讲",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mastery": 4,
+            "spirit":-2,
+            "mood":0
+          }
+        },
+        {
+          "text": "向前排移动",
+          "nextNodeId": 1,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "系统",
+      "text": "选择离开教室的你并未掌握课程内容，并且你已经知道老师布置了作业",
+      "choices": [
+        {
+          "text": "自学课程内容，并认真完成作业",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mastery": 4,
+            "spirit":-2,
+            "mood":-2
+          }
+        },
+        {
+          "text": "继续摆烂,不学习课程内容,使用AI来完成作业",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mood":2,
+            "spirit":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "张绍群",
+      "text": "课程结束后，老师布置了一些基础练习题。",
+      "choices": [
+        {
+          "text": "自主完成练习题",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "mastery": 4,
+            "spirit":-2,
+            "mood":-2
+          }
+        },
+         {
+          "text": "为了省事使用AI完成作业",
+          "nextNodeId": 5,
+          "attributeEffects": {
+            "spirit":2,
+            "mood":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 5,
+      "speakerName": "系统",
+      "text": "你完成了练习题",
+      "choices":[
+        {
+          "text": "练习题已完成",
+          "nextNodeId": -1,
+          "attributeEffects": {},
+         "description": "学习任务完成",
+         "triggerEvent": {
+         "type": "Notification",
+         "props": {
+           "taskAdvance": "classroom_PS",
+           "message": "虽然不清楚你是否真的认真完成了学习，但是我们也应继续下一阶段了！"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

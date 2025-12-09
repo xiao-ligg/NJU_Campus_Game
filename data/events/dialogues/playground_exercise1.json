@@ -1,0 +1,124 @@
+{
+  "eventName": "校园跑",
+  "rootNodeId": 0,
+  "nodes": [
+    {
+      "nodeId": 0,
+      "speakerName": "你",
+      "text": "今天的校园跑该怎么办呢？",
+      "choices": [
+        {
+          "text": "找人代刷",
+          "nextNodeId": 1,
+          "attributeEffects": {
+            "spirit": 4,
+            "strength": -2
+          }
+        },
+        {
+          "text": "骑车",
+          "nextNodeId": 2,
+          "attributeEffects": {
+            "spirit": 2,
+            "strength": 2
+          }
+        },
+        {
+          "text": "自己跑",
+          "nextNodeId": 3,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 1,
+      "speakerName": "系统",
+      "text": "别人很快帮你刷完了校园跑。",
+      "choices": [
+        {
+          "text": "下次还是自己跑",
+          "nextNodeId": 5,
+          "attributeEffects": {}
+        }
+      ]
+    },
+    {
+      "nodeId": 2,
+      "speakerName": "系统",
+      "text": "你在骑车时不禁哼起了小曲:“哈基米呀南北绿豆...”",
+      "choices": [
+        {
+          "text": "慢慢骑完这次校园跑",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "mood":2
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 3,
+      "speakerName": "系统",
+      "text": "你在跑步时大口喘着气，感觉有些吃力。",
+      "choices": [
+        {
+          "text": "这次还是算了吧，剩下的骑车刷完吧",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "strength": 2,
+            "spirit": -2
+          }
+        },
+        {
+          "text": "我要坚持跑完这次校园跑",
+          "nextNodeId": 4,
+          "attributeEffects": {
+            "strength": 4,
+            "mood": 2,
+            "spirit":-2
+          },
+          "triggerEvent": {
+            "type": "RunGame",
+            "props": {
+              "taskId": "playground_training",
+              "requiredTasks_v1": "playground_intro:1",
+              "gameDuration": 25,
+              "description": "跑步训练"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": 4,
+      "speakerName": "系统",
+      "text": "你刷完本次校园跑，心情很好",
+      "choices": [
+        {
+          "text": "确定",
+          "nextNodeId": 5,
+          "attributeEffects": {}
+          }
+      ]
+    },
+    {
+      "nodeId": 5,
+      "speakerName": "系统",
+      "text": "校园跑结束了",
+      "choices": [
+        {
+          "text": "加油！",
+          "nextNodeId": -1,
+          "attributeEffects": {},
+          "triggerEvent": {
+            "type": "Notification",
+            "props": {
+              "taskAdvance": "playground_exercise1",
+              "message": "当前校园跑已经完成。"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
